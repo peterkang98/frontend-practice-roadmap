@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘의 할 일</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script src="./dist/index.js" type="module"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>오늘의 할 일</h1>
+    <div class="flex-container">
+      <label for="add-todo" class="sr-only">할 일 추가: </label>
+      <input type="text" id="add-todo" placeholder="할 일을 입력하세요">
+      <button type="button" id="add-new-todo">추가</button>
+    </div>
+  </header>
+  <main class="container">
+    <search id="todo-filters">
+    </search>
+    <div>
+      <ul class="todo-list" id="todo-list">
+      </ul>
+    </div>
+    <p id="incomplete-todo-cnt"></p>
+  </main>
+  <footer class="container">
+    <p>© 2026 강동현.</p>
+  </footer>
+</body>
+</html>
