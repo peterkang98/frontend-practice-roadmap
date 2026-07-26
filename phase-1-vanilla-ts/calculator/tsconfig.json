@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    // 변환될 자바스크립트 버전 (ESNext는 최신)
+    "target": "ESNext",
+    // 변환될 자바스크립트가 사용할 모듈 시스템 (ESNext = ES Module)
+    "module": "ESNext",
+    // 타입 정의 파일(.d.ts 확장자)의 타입 검사를 생략 (가끔 라이브러리의 타입 정의 파일에서 타입 오류가 발생)
+    "skipLibCheck": true,
+    // 컴파일된 자바스크립트 파일이 어디에 위치할지
+    "outDir": "dist",
+    // 엄격한 타입 검사
+    "strict": true,
+    // null을 아무 변수 타입에 넣을 수 있게 함 (strict 옵션이 꺼져있으면 자동으로 strictNullChecks도 같이 꺼짐)
+    "strictNullChecks": false,
+    // 모든 파일을 개별 모듈로 만들어줌
+    "moduleDetection": "force",
+    // include에 설정한 경로에 자바스크립트 파일이 존재하는걸 허용
+    "allowJs": true,
+  },
+}
