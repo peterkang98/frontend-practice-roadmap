@@ -32,7 +32,7 @@ function loadTodoList(): Todo[] {
 
 let todoList: Todo[] = loadTodoList();
 
-const inputTag = document.getElementById("add-todo") as HTMLInputElement
+const inputTag = document.getElementById("add-todo") as HTMLInputElement;
 const addBtn = document.getElementById("add-new-todo") as HTMLButtonElement;
 const todoListTag = document.getElementById("todo-list") as HTMLUListElement;
 const filterSearch = document.getElementById("todo-filters") as HTMLElement;
