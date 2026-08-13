@@ -1,0 +1,113 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Spring Boot에서 프론트엔드까지, 풀스택 도전기",
+      "author": "강동현",
+      "content": "백엔드만 3년 넘게 하다가 프론트엔드를 다시 처음부터 공부하고 있습니다. HTML/CSS부터 시작해서 이제 React까지 왔는데, 확실히 백엔드에서 익힌 타입/설계 감각이 도움이 되는 것 같아요. 비슷한 고민 하시는 분들 계신가요?",
+      "createdAt": "2026-07-01"
+    },
+    {
+      "id": 2,
+      "title": "React Query vs Zustand, 언제 뭘 써야 할까?",
+      "author": "김민지",
+      "content": "서버에서 받아온 데이터는 React Query, 클라이언트에서만 쓰는 상태(모달 열림 여부 등)는 Zustand로 나누고 있는데 이 기준이 맞는지 모르겠어요. 다들 어떻게 나누시나요.",
+      "createdAt": "2026-07-02"
+    },
+    {
+      "id": 3,
+      "title": "타입스크립트 strict 모드 켜니까 인생이 편해졌어요",
+      "author": "이준호",
+      "content": "처음엔 에러 메시지 때문에 짜증 났는데, 막상 켜고 나니 런타임 버그가 확실히 줄었습니다. 특히 null/undefined 관련 실수를 컴파일 타임에 잡아주는 게 크네요.",
+      "createdAt": "2026-07-03"
+    },
+    {
+      "id": 4,
+      "title": "Next.js App Router 마이그레이션 후기",
+      "author": "박서연",
+      "content": "Pages Router에서 App Router로 옮기면서 서버 컴포넌트/클라이언트 컴포넌트 구분이 제일 헷갈렸어요. 결국 상호작용(onClick, useState)이 있는 것만 클라이언트로 표시하는 원칙으로 정리했습니다.",
+      "createdAt": "2026-07-04"
+    },
+    {
+      "id": 5,
+      "title": "주니어 백엔드 개발자가 프론트엔드 배우는 이유",
+      "author": "최유진",
+      "content": "API만 만들다 보니 실제로 그 API가 화면에서 어떻게 쓰이는지 감이 없더라고요. 프론트를 조금이라도 알면 API 설계할 때 사용하는 입장을 더 잘 고려하게 되는 것 같습니다.",
+      "createdAt": "2026-07-05"
+    },
+    {
+      "id": 6,
+      "title": "CSS Grid vs Flexbox, 헷갈릴 때 정리",
+      "author": "정하늘",
+      "content": "1차원 레이아웃(한 줄 또는 한 열)이면 Flexbox, 2차원(행+열 동시)이면 Grid로 나누니까 훨씬 명확해졌어요. 카드形 목록은 대부분 Grid가 편합니다.",
+      "createdAt": "2026-07-06"
+    },
+    {
+      "id": 7,
+      "title": "Spring Security + JWT 인증 구현하면서 삽질한 것들",
+      "author": "강동현",
+      "content": "토큰을 어디에 저장할지(쿠키 vs localStorage) 고민을 정말 오래 했습니다. 결국 httpOnly 쿠키로 결정했는데, 그 이유를 정리해서 공유합니다.",
+      "createdAt": "2026-07-07"
+    },
+    {
+      "id": 8,
+      "title": "사이드 프로젝트 추천 아이디어 모음",
+      "author": "오세훈",
+      "content": "가계부, 독서 기록, 습관 트래커... 다들 사이드 프로젝트로 뭐 만드셨는지 궁금합니다. 풀스택 연습용으로 적당한 규모의 아이디어 찾고 있어요.",
+      "createdAt": "2026-07-08"
+    },
+    {
+      "id": 9,
+      "title": "React Compiler 켜봤는데 후기 남깁니다",
+      "author": "김민지",
+      "content": "useMemo, useCallback을 거의 다 지웠는데도 성능이 그대로거나 오히려 나아졌어요. 이제 수동 메모이제이션은 정말 특수한 경우에만 필요한 것 같습니다.",
+      "createdAt": "2026-07-09"
+    },
+    {
+      "id": 10,
+      "title": "포트폴리오 사이트 리뷰 부탁드려요",
+      "author": "이준호",
+      "content": "반응형 랜딩페이지 완성했는데 피드백 받고 싶습니다. 특히 접근성 부분(헤딩 구조, 폼 라벨) 잘 지켰는지 봐주시면 감사하겠습니다.",
+      "createdAt": "2026-07-10"
+    },
+    {
+      "id": 11,
+      "title": "TanStack Query로 서버 상태 관리하니 useEffect 지옥에서 탈출",
+      "author": "박서연",
+      "content": "fetch, 로딩, 에러, 캐싱을 직접 다 구현하다가 TanStack Query로 옮기니 코드가 반으로 줄었어요. 다만 처음엔 개념(staleTime, invalidateQueries)이 좀 헷갈렸습니다.",
+      "createdAt": "2026-07-11"
+    },
+    {
+      "id": 12,
+      "title": "개발자 이직 준비 어떻게 하시나요",
+      "author": "최유진",
+      "content": "포트폴리오, 알고리즘, CS 지식 중에 뭐부터 준비해야 할지 감이 안 잡히네요. 다들 어떤 순서로 준비하셨는지 궁금합니다.",
+      "createdAt": "2026-07-12"
+    },
+    {
+      "id": 13,
+      "title": "Tailwind CSS 도입 후 CSS 파일이 사라졌어요",
+      "author": "정하늘",
+      "content": "처음엔 클래스가 너무 길어져서 거부감이 있었는데, 막상 써보니 파일 왔다갔다 안 해도 되니까 오히려 더 빨라졌습니다. shadcn/ui랑 같이 쓰니 더 편하네요.",
+      "createdAt": "2026-07-13"
+    },
+    {
+      "id": 14,
+      "title": "오늘의 삽질: json-server 버전 이슈",
+      "author": "강동현",
+      "content": "최신 버전(1.0 베타) 설치했다가 댓글 관계 조회가 안 돼서 한참 헤맸습니다. 0.17.4로 버전 고정하니 바로 해결됐어요. 버전 확인은 항상 습관 들여야겠습니다.",
+      "createdAt": "2026-07-14"
+    }
+  ],
+  "comments": [
+    { "id": 1, "postId": 1, "author": "김민지", "content": "저도 딱 같은 상황이에요! 화이팅입니다.", "createdAt": "2026-07-01T10:15:00" },
+    { "id": 2, "postId": 1, "author": "이준호", "content": "백엔드 감각이 프론트에도 도움 많이 되더라고요.", "createdAt": "2026-07-01T14:20:00" },
+    { "id": 3, "postId": 2, "author": "박서연", "content": "저도 그 기준으로 나누고 있어요. 서버/클라이언트 상태 구분이 핵심인 것 같습니다.", "createdAt": "2026-07-02T09:30:00" },
+    { "id": 4, "postId": 4, "author": "최유진", "content": "저도 그 기준(상호작용 유무)으로 판단하니까 훨씬 수월했어요.", "createdAt": "2026-07-04T11:00:00" },
+    { "id": 5, "postId": 4, "author": "오세훈", "content": "혹시 loading.tsx, error.tsx도 같이 적용하셨나요?", "createdAt": "2026-07-04T16:45:00" },
+    { "id": 6, "postId": 7, "author": "정하늘", "content": "httpOnly 쿠키 선택 이유 자세히 궁금합니다! 글로 정리해주실 수 있나요?", "createdAt": "2026-07-07T13:10:00" },
+    { "id": 7, "postId": 9, "author": "강동현", "content": "오 저도 켜봐야겠네요. 후기 감사합니다.", "createdAt": "2026-07-09T08:50:00" },
+    { "id": 8, "postId": 11, "author": "이준호", "content": "staleTime 개념 저도 처음에 헷갈렸는데, 캐시 신선도라고 생각하니 이해되더라고요.", "createdAt": "2026-07-11T10:05:00" },
+    { "id": 9, "postId": 11, "author": "김민지", "content": "invalidateQueries 타이밍 잡는 게 아직도 어려워요.", "createdAt": "2026-07-11T15:30:00" }
+  ]
+}
